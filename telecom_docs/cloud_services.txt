@@ -1,0 +1,22 @@
+ZENDS COMMUNICATIONS - CLOUD SERVICES GUIDE
+DEMO KNOWLEDGE BASE DOCUMENT
+
+This is illustrative content for the project demo, not a description of a real cloud product or contract.
+
+Cloud service overview
+Cloud services provide access to computing resources, storage, applications, or hosted platforms over a network. Available features depend on the actual subscription and service terms.
+
+Access problems
+Confirm the customer is using the correct application or service address. Check whether other internet services work and whether the problem affects one user or multiple users. Record the timestamp, error message, affected feature, and troubleshooting already attempted.
+
+Performance problems
+Determine whether slowness affects one operation or the whole service. Record timestamps and visible error identifiers. Do not claim a platform outage unless verified through an authorized status source.
+
+Data and account security
+Use strong unique passwords and multi-factor authentication where supported. Do not share credentials, tokens, or one-time passcodes. Grant access only to people who need it. Follow the service's documented backup, retention, and recovery procedures.
+
+Billing and subscription
+Subscription limits, storage quotas, usage charges, cancellation terms, and refunds must be checked against the customer's actual plan and approved service terms.
+
+Escalation
+Capture the service name, timestamp, error message, affected users, and troubleshooting steps. Never include passwords, tokens, or secret keys in support tickets.

@@ -1,0 +1,19 @@
+ZENDS COMMUNICATIONS - BROADBAND GUIDE
+DEMO KNOWLEDGE BASE DOCUMENT
+
+This is sample guidance for a project demonstration, not a list of real provider plans.
+
+Understanding speed
+Advertised speed is generally a plan-level or maximum figure. Actual performance can vary with router placement, walls, interference, device capability, Wi-Fi signal, and the number of connected devices. A wired Ethernet test can help distinguish a line issue from a Wi-Fi issue.
+
+Slow broadband troubleshooting
+Restart the router and allow it to reconnect. Place it in an open central location. Pause background downloads and streaming, then test again. If possible, test with an Ethernet cable. Record the result, time, connection type, and device.
+
+Router and Wi-Fi
+Keep ventilation openings clear. Use the router's official instructions for configuration and updates. Use a strong Wi-Fi password. Do not factory-reset the router unless support or its documentation recommends it, because configuration may be erased.
+
+Installation and interruptions
+Appointment availability and restoration estimates must be confirmed using the provider's actual scheduling or network systems. The assistant must not invent appointments or restoration commitments.
+
+Escalation
+Repeated disconnections, persistent loss of service, or suspected line damage should be referred to technical support.

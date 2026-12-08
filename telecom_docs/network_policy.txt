@@ -1,0 +1,19 @@
+ZENDS COMMUNICATIONS - NETWORK SUPPORT POLICY
+DEMO KNOWLEDGE BASE DOCUMENT
+
+This is illustrative sample troubleshooting content, not an official service-level agreement.
+
+Slow or unstable internet
+First determine whether the issue affects one device or several. Check that the plan is active and mobile data or Wi-Fi is enabled. Restart the device. For Wi-Fi, restart the router and test close to it. If possible, compare performance in another location.
+
+No signal or dropped calls
+Check local coverage conditions, restart the device, confirm that the SIM or eSIM is active, and check that network selection is automatic. If the issue continues, record the approximate location, time, device model, and frequency of dropped calls.
+
+Network outage
+Support should verify outage information through an authorized network-status source before confirming an outage. Share only verified affected areas and restoration updates. Never invent a restoration time.
+
+Escalation
+Persistent or widespread issues should be escalated with the location, timestamps, affected service, troubleshooting completed, and relevant error messages.
+
+Customer communication
+Acknowledge the inconvenience and distinguish confirmed facts from estimates.
