@@ -1,0 +1,19 @@
+ZENDS COMMUNICATIONS - BILLING POLICY
+DEMO KNOWLEDGE BASE DOCUMENT
+
+This is illustrative sample content created to restore the project's RAG demo. It is not an official policy of a real telecom provider.
+
+Billing cycle
+A monthly bill may summarize plan charges, add-ons, usage charges, taxes, credits, adjustments, the billing period, and the due date. Customers should review the itemized bill and compare unfamiliar charges with recent plan changes or purchases.
+
+Unexpected charges
+Customers should note the bill period, disputed item, amount, and charge description. They can contact support for an account-history review. Support should investigate before confirming whether a correction or credit is appropriate.
+
+Payments
+Customers should retain payment confirmations until the payment appears in their account. Posting times can vary by payment provider. If a payment remains missing beyond the provider's stated processing period, support should verify the transaction using its reference.
+
+Billing disputes
+A dispute should include the bill period, disputed item, amount, and explanation. Support should record the concern, investigate the account history, and communicate the verified outcome. Any adjustment must follow the provider's approved procedures.
+
+Security
+Customers should never share passwords, one-time passcodes, or full payment-card details in a support conversation.
